@@ -1,0 +1,9 @@
+name: punch_core
+description: Shared boxing sensor and punch models.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: ^3.9.2
+dev_dependencies:
+  test: ^1.26.2
+  lints: ^5.1.1
